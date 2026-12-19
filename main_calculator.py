@@ -1,4 +1,4 @@
-from kalkulator import pengurangan, pembagian, penjumlahan, perkalian
+from kalkulator import pengurangan, pembagian, penjumlahan, multiplication, perpangkatan
 
 x = int(input("Masukkan angka: "))
 y = int(input("Masukkan angka: "))
@@ -11,6 +11,8 @@ elif op == "-":
 elif op == "/":
     print(pembagian(x,y))
 elif op == "*":
-    print(perkalian(x,y))
+    print(multiplication(x,y))
+elif op == "**":
+    print(perpangkatan(x,y))
 else: 
     print("Operator unknown")
