@@ -8,6 +8,8 @@ def pembagian (x,y):
 def penjumlahan(x,y):
     return x+y
     
-def perkalian(x, y):
+def multiplication(x, y):
     return x * y
 
+def perpangkatan (x,y):
+    return x**y
