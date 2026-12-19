@@ -13,3 +13,6 @@ def multiplication(x, y):
 
 def perpangkatan (x,y):
     return x**y
+
+def akar (x,y):
+    return x**1/y
